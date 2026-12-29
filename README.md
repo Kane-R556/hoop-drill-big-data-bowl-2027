@@ -12,7 +12,7 @@ Our entry for the [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/n
 
 ## Where to look
 
-- **Writeup:** [on Kaggle](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/new-writeup-1798142105251) or [here](writeup.md)
+- **Writeup:** [read it here](writeup.md). The [Kaggle page](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/new-writeup-1798142105251) was not visible to other visitors as of December 29, 2026.
 - **Notebook:** [on Kaggle, with output](https://www.kaggle.com/code/kane25/nfl-big-data-bowl-2027-combine-tracking) or [the code here](notebook.ipynb)
 - **Film:** [YouTube, 3:31](https://www.youtube.com/watch?v=QP2IbBVWNrw)
 
